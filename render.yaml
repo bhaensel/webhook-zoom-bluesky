@@ -1,12 +1,19 @@
 services:
-  - type: web
-    name: Zoom Video SDK Auth Sample
-    runtime: node
-    buildCommand: npm install
-    startCommand: npm start
-    repo: https://github.com/zoom/webhook-sample
-    rootDir: .
-    plan: free
-    envVars:
-      - key: ZOOM_WEBHOOK_SECRET_TOKEN
-        sync: false
+ - type: web
+   name: Zoom Webhook Sample
+   runtime: node
+   buildCommand: npm install
+   startCommand: npm start
+   repo: https://github.com/bhaensel/webhook-zoom-bluesky.git
+   rootDir: .
+   plan: free
+   envVars:
+     - key: ZOOM_WEBHOOK_SECRET_TOKEN
+       value: T8FuxSNMQdm22TXe5JLz9Q
+       sync: false
+     - key: HEVO_WEBHOOK_URL
+       value: https://us-webhook.hevodata.com/t/trmi8zhhut
+       sync: false
+     - key: PORT
+       value: 10000
+       sync: false
